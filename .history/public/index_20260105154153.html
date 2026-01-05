@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bình chọn nhân viên xuất sắc</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'></text></svg>"
+    />
+  </head>
+
+  <body>
+    <main class="container">
+      <!-- Category Selection -->
+      <div class="category-selector" id="categorySelector">
+        <h1>Bình chọn nhân viên xuất sắc</h1>
+        <div class="category-buttons" id="categoryButtons">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+
+      <!-- Loading State -->
+      <div class="loading" id="loadingState">
+        <p>⏳ Đang tải...</p>
+      </div>
+
+      <!-- Top 3 Podium -->
+      <div class="podium-container" id="podiumContainer" style="display: none">
+        <!-- Rendered by JS -->
+      </div>
+
+      <!-- Remaining Candidates -->
+      <div class="candidate-grid" id="candidateGrid">
+        <!-- Rendered by JS -->
+      </div>
+    </main>
+
+    <!-- Vote Confirmation Modal -->
+    <div
+      id="voteModal"
+      style="
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.8);
+        z-index: 1000;
+        align-items: center;
+        justify-content: center;
+      "
+    >
+      <div
+        style="
+          background: white;
+          padding: 40px;
+          border-radius: 20px;
+          text-align: center;
+          max-width: 400px;
+        "
+      >
+        <h2 style="color: #6b3d52; margin-bottom: 20px">✅ Cảm ơn bạn!</h2>
+
+        <p style="color: #2c2c2c; font-size: 1.1rem">
+          Phiếu bầu của bạn đã được ghi nhận.
+        </p>
+
+        <button
+          onclick="closeModal()"
+          style="
+            margin-top: 20px;
+            background: #6b3d52;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 25px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+          "
+        >
+          Đóng
+        </button>
+      </div>
+    </div>
+
+    <script type="module" src="vote.js"></script>
+  </body>
+</html>
